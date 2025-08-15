@@ -1,0 +1,2 @@
+# SEM-AI-CROP-DISEASE-DETECTION-PROJECT
+Digitaley Drive Hackathon 2025
