@@ -7,11 +7,11 @@ from sklearn.linear_model import LinearRegression
 import joblib
 
 def load_preprocesser():
-    preprocesser = joblib.load("preprocesser.joblib")
+    preprocesser = joblib.load("./models/preprocesser.joblib")
     return preprocesser
 
 def load_lr_model():
-    lr_model = joblib.load("lr_model.joblib")
+    lr_model = joblib.load("./models/lr_model.joblib")
     return lr_model
 
 def predict(input_data: list, preprocesser, lr_model):
