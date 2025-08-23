@@ -5,7 +5,6 @@ Digitaley Drive Hackathon 2025
 
 This project utilizes machine learning to predict crop yield based on various environmental and agricultural factors. The model is built using Python, focusing on data preprocessing, model training, and evaluation to deliver an accurate predictive tool.
 
-\<br\>
 
 ## 📊 Dataset
 
@@ -13,7 +12,6 @@ The dataset used in this project is sourced from Kaggle. It contains information
 
 **Dataset Link**: [Agriculture Crop Yield](https://www.kaggle.com/datasets/samuelotiattakorah/agriculture-crop-yield)
 
-\<br\>
 
 ## ⚙️ How to Reproduce the Analysis
 
